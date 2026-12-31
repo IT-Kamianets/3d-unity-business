@@ -1,0 +1,19 @@
+{
+  "name": "com.itkamianets.3d-unity-business",
+  "version": "0.1.0",
+  "displayName": "Unity Business",
+  "description": "The ground of a business simulator: a clock with opening hours and shifts, also for a business that never closes, a real calendar, the plan of a week, and the taxes of a sole trader in Ukraine.",
+  "unity": "6000.7",
+  "dependencies": {},
+  "keywords": [
+    "business",
+    "simulator",
+    "clock",
+    "calendar",
+    "taxes",
+    "engine"
+  ],
+  "author": {
+    "name": "IT Kamianets"
+  }
+}
